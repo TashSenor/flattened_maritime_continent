@@ -1,0 +1,18 @@
+# Jupyter's autosave snapshots
+.ipynb_checkpoints/
+
+# Python compiled bytecode (created whenever code is imported)
+__pycache__/
+*.pyc
+
+# Data files - too big for GitHub, regenerable from source
+modified_startdumps/
+*.nc
+
+# Generated outputs (figures, filled fields, etc.)
+FIGS/
+
+# Other scripts
+hov_compare.ipynb
+map_compare.ipynb
+alpha_infill_mask.ipynb
